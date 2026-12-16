@@ -189,6 +189,10 @@ limitations-to-challenges, goal-to-contribution-1, challenge-to-module
 mapping, contribution-to-section mapping). The same internal planning,
 externalized once, on request.
 
+See: references/worked-examples.md for three worked outlines (Alpha-SQL,
+AFlow, LEAD) with the type positioning and the six-paragraph plan. They
+omit the gaps and the five checks; add those for the user.
+
 ## Tone references
 
 The shared style references live with their canonical copies in

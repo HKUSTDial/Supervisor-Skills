@@ -5,8 +5,8 @@
 > the output. The delivered product is six paragraphs of flowing prose,
 > with no labels, no "Paragraph 1: Background" headings, and no bulleted
 > lists of limitations or challenges. Use these examples to understand what
-> a strong logical chain looks like, then realise it as prose. (They double
-> as the target format for the explicit outline mode.)
+> a strong logical chain looks like, then realise it as prose. (They also
+> show the paragraph plan used in the explicit outline mode.)
 
 ## Table of contents
 
