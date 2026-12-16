@@ -1,6 +1,6 @@
 # Benchmark/Evaluation Paper Writing System
 
-> Historical notes, superseded by `SKILL.md`. The `bench-*` names in the stage table below are stage names from older documentation and are not skills in this repository; each stage maps to a file in `references/` (gap-analysis, benchmark-design, construction-pipeline, experiments, paper-structure, checklist).
+> Historical notes, superseded by `SKILL.md`. The `bench-*` names in the stage table below are stage names from older documentation and are not skills in this repository. Do not invoke them. Each stage maps to a file in `references/`: 1 `gap-analysis.md`, 2 `benchmark-design.md`, 3 `construction-pipeline.md`, 4 `experiments.md`, 5 `paper-structure.md`, 6 `checklist.md`.
 
 A systematic workflow for writing Benchmark/Evaluation papers targeting top-tier AI venues (NeurIPS, ICLR, ICML, ACL, EMNLP, CVPR).
 
@@ -58,9 +58,9 @@ digraph bench_pipeline {
 }
 ```
 
-When invoked, ask the user: **"Which stage is the benchmark paper currently at?"** and present:
+The earlier orchestrator asked the user **"Which stage is the benchmark paper currently at?"** and presented this table:
 
-| Stage | Condition | Invoke Skill | Key Question Answered |
+| Stage | Condition | Old stage name | Key Question Answered |
 |-------|-----------|-------------|----------------------|
 | 1. Gap Analysis | Still exploring why this benchmark needs to exist | `bench-gap-analysis` | Why does this benchmark need to exist? |
 | 2. Benchmark Design | Gap confirmed, currently designing the benchmark system | `bench-design` | What does the benchmark look like? |
@@ -69,7 +69,7 @@ When invoked, ask the user: **"Which stage is the benchmark paper currently at?"
 | 5. Paper Structure | Experiments complete, currently writing the paper | `bench-paper-structure` | How to organize and write the paper? |
 | 6. Pre-submission Checklist | First draft complete, running pre-submission checks | `bench-checklist` | Is the paper ready to submit? |
 
-If the user describes their situation without choosing a number, infer the stage from context and confirm before routing.
+If the user described their situation without choosing a number, the orchestrator inferred the stage from context and confirmed it before routing.
 
 ## Reference Exemplars
 
@@ -81,7 +81,7 @@ This skill system draws from three published benchmark papers as recurring case 
 | **nvBench 2.0** | NeurIPS 2025 | Text-to-Visualization | Controlled ambiguity injection from unambiguous seeds |
 | **VisJudge-Bench** | ICLR 2026 | Visualization Evaluation | Adaptive question generation + 3-stage expert annotation |
 
-Each sub-skill references these papers as concrete examples of successful strategies. A detailed instantiation template is available in `references/instantiation-template.md`.
+Most stage reference files use these papers as concrete examples of successful strategies. A detailed instantiation template is available in `references/instantiation-template.md`.
 
 ## Recommended Paper Structure
 
