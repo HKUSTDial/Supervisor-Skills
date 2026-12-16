@@ -17,7 +17,9 @@ scoring, and the Strong Accept verdicts for Alpha-SQL and AFlow (one
 dimension at 8+) do not follow the current SKILL.md, which governs
 delivery and verdicts. The examples ground the scoring rubric and the
 paradigm-shift probe in concrete work. They are not predictions; the
-papers are already published and accepted at their venues.
+papers are already published and accepted at their venues. The
+evaluations are illustrative. Details may differ from the handbook
+case studies; for facts about the papers, the handbook governs.
 
 Sources: `handbook/06_Case_Studies/6.1_ICML_2025_Alpha-SQL*.md`,
 `handbook/06_Case_Studies/6.2_ICLR_2025_AFlow*.md`,

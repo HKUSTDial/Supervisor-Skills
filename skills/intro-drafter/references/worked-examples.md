@@ -20,8 +20,9 @@
 
 Each example below reverse-engineers a published Introduction into the
 six-paragraph plan that should sit in your head before drafting. The plans
-are faithful to the published papers, with some writing points paraphrased.
-Sources are `handbook/06_Case_Studies/6.1`, `6.2`, and `6.3`.
+are illustrative. Details may differ from the handbook case studies; for
+facts about the papers, the handbook governs. Sources are
+`handbook/06_Case_Studies/6.1`, `6.2`, and `6.3`.
 
 The purpose is to show the level of structural clarity you should have
 internally before writing prose. The published Introductions themselves

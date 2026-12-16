@@ -12,7 +12,9 @@
 
 Each example below is a retrospective filling of the thinking
 template for a published paper. Ratings reflect what a strong
-pre-submission filling looks like. Sources are
+pre-submission filling looks like. The fillings are illustrative.
+Details may differ from the handbook case studies; for facts about the
+papers, the handbook governs. Sources are
 `handbook/06_Case_Studies/6.1`, `6.2`, and
 `6.3`.
 
