@@ -140,7 +140,7 @@ Include 2-4 case studies for qualitative depth:
 
 ## 7. Companion Method Experiments (If Applicable)
 
-If proposing a companion method (from bench-design):
+If proposing a companion method (see benchmark-design.md, Element 5):
 
 - Comparison with baselines on the new benchmark
 - Ablation study of method components

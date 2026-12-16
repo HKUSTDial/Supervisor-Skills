@@ -191,7 +191,7 @@ Organize into 2-3 subsections:
 
 ## Key Writing Techniques for Benchmark Papers
 
-1. **"Finding X" summaries**: Bold-highlight after each major analysis (see bench-experiments)
+1. **"Finding X" summaries**: Bold-highlight after each major analysis (see experiments.md)
 2. **Design rationale over description**: For every choice, explain WHY, not just WHAT
 3. **Concrete numbers**: "We evaluate 15 models across 6 dimensions" not "many models"
 4. **Active positioning**: "the FIRST benchmark to..." / "Unlike prior work, we..."

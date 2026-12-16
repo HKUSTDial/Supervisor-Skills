@@ -145,7 +145,7 @@ Help the user fill in this structured template:
 
 ```
 Benchmark Name: [Name]
-Gap Statement: [From bench-gap-analysis]
+Gap Statement: [From gap-analysis.md]
 Research Questions: [RQ1, RQ2, RQ3]
 
 Design Goals:

@@ -83,4 +83,4 @@ Typical RQ examples:
 | RQ2 | What specific sub-capabilities differentiate strong vs. weak models in [this dimension]? | §4.3 Fine-grained Analysis |
 | RQ3 | How does [factor: model scale / prompting / domain knowledge] affect performance, and how do models compare with human experts? | §4.3 + Human vs. Model |
 
-These RQs will drive the experiment design (bench-experiments) and structure the paper. Each RQ should correspond to a subsection in the experiments chapter.
+These RQs will drive the experiment design (see experiments.md) and structure the paper. Each RQ should correspond to a subsection in the experiments chapter.

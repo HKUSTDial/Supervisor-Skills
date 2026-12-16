@@ -105,7 +105,7 @@ Minor issues:    [count], [list]
 
 ## After the Checklist
 
-- **If critical issues remain**: Help the user fix them by routing back to the relevant sub-skill (e.g., missing pipeline figure → bench-construction concepts)
+- **If critical issues remain**: Help the user fix them by routing back to the relevant reference file (e.g., missing pipeline figure → construction-pipeline.md)
 - **If all clear**: Confirm readiness and remind about:
   - Venue-specific formatting and templates
   - Supplementary material preparation

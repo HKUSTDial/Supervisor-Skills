@@ -30,7 +30,7 @@ Use this template to concretize your benchmark idea before writing. Fill in each
 | **What makes your evaluation definition unique** vs. existing benchmarks? | |
 | **Sub-dimensions** in your evaluation framework | |
 
-## 3. Gap Analysis (bench-gap-analysis)
+## 3. Gap Analysis
 
 | Field | Your Answer |
 |-------|-------------|
@@ -49,7 +49,7 @@ Use this template to concretize your benchmark idea before writing. Fill in each
 | RQ2 | | §4.3 |
 | RQ3 | | §4.3 |
 
-## 5. Benchmark Design (bench-design)
+## 5. Benchmark Design
 
 ### Design Goals
 
@@ -91,7 +91,7 @@ Use this template to concretize your benchmark idea before writing. Fill in each
 | Optimization Technique | |
 | Expected Improvement | |
 
-## 6. Construction Pipeline (bench-construction)
+## 6. Construction Pipeline
 
 | Field | Your Answer |
 |-------|-------------|
@@ -142,7 +142,7 @@ Use this template to concretize your benchmark idea before writing. Fill in each
 | **How do you prevent training data leakage?** | |
 | **Data provenance verification strategy** | |
 
-## 11. Experiment Plan (bench-experiments)
+## 11. Experiment Plan
 
 ### Baseline Models
 

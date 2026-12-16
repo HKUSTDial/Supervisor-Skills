@@ -1,5 +1,7 @@
 # Benchmark/Evaluation Paper Writing System
 
+> Historical notes, superseded by `SKILL.md`. The `bench-*` names in the stage table below are stage names from older documentation and are not skills in this repository; each stage maps to a file in `references/` (gap-analysis, benchmark-design, construction-pipeline, experiments, paper-structure, checklist).
+
 A systematic workflow for writing Benchmark/Evaluation papers targeting top-tier AI venues (NeurIPS, ICLR, ICML, ACL, EMNLP, CVPR).
 
 ## Core Philosophy
