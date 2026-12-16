@@ -12,10 +12,12 @@
 
 Each example below is a retrospective evaluation of a published paper
 as if the idea had been submitted for evaluation at the pre-writing
-stage. The format matches the skill's output contract. The examples
-ground the scoring rubric and the paradigm-shift probe in concrete
-work. They are not predictions; the papers are already published and
-accepted at their venues.
+stage. The section order, the printed integrity-gate line, the probe
+scoring, and the Strong Accept verdicts for Alpha-SQL and AFlow (one
+dimension at 8+) do not follow the current SKILL.md, which governs
+delivery and verdicts. The examples ground the scoring rubric and the
+paradigm-shift probe in concrete work. They are not predictions; the
+papers are already published and accepted at their venues.
 
 Sources: `handbook/06_Case_Studies/6.1_ICML_2025_Alpha-SQL*.md`,
 `handbook/06_Case_Studies/6.2_ICLR_2025_AFlow*.md`,
@@ -115,7 +117,7 @@ search-based view of agent workflows has not appeared in ICLR before.
 | Technology Cycle | Yes | LLMs make operator-graph search meaningful |
 | Hamming's Rule | Partial | Important for agent research |
 
-Probe score: 5. Disruptive seeds present. Recommend reading handbook
+Probe score: 5. Disruptive potential. Recommend reading handbook
 2.3 for deepening the framing around "workflow as a first-class
 object".
 
@@ -175,7 +177,7 @@ as the contribution, and provides the method.
 | Technology Cycle | Partial | Instruction tuning only recently became a bottleneck |
 | Hamming's Rule | Partial | Important to scale efficiency |
 
-Probe score: 5. Disruptive seeds. Recommend reading handbook 2.3 for
+Probe score: 5. Disruptive potential. Recommend reading handbook 2.3 for
 deepening the First Principles framing.
 
 **5. Feasibility.** Yellow on timeline; six months is aggressive for

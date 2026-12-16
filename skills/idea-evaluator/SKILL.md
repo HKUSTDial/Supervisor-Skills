@@ -166,6 +166,11 @@ base model, favorable samples), cap that dimension until an ablation
 isolates the core mechanism. The scoring reference's final two
 sections cover both rules in detail.
 
+See: references/worked-examples.md for three retrospective evaluations
+(Alpha-SQL, AFlow, LEAD) that apply the rubric and the probe to
+published papers. Use them to calibrate scores only; where their
+layout or verdicts differ from this file, this file wins.
+
 For non-STEM paradigms, score the substitute dimensions from
 references/domain-evaluation-frameworks.md instead, under the same
 discipline.
@@ -176,6 +181,12 @@ See: references/paradigm-shift-probe.md for the four probing principles
 (First Principles, Elephant in the Room, Technology Cycle, Hamming's
 Rule) and the cross-reference to handbook section 2.3 when deeper
 disruptive-innovation exploration is needed.
+
+See: references/paradigm-first-principles.md,
+references/paradigm-elephant.md, references/paradigm-technology-cycle.md,
+and references/paradigm-hamming.md for each principle in depth, and
+references/paradigm-examples.md for four published reframings traced
+back to their principles.
 
 Test the idea against four questions:
 
