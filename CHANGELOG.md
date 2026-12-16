@@ -9,6 +9,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Added
 
 - `rebuttal-guidance`, contributed by an outside author (2026-09-05).
+- `scripts/lint_skills.py` reports a `references/*.md` file that no
+  other file in the same skill names (#18).
 
 ### Changed
 
@@ -40,6 +42,26 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   Method (optional), §4 Experiments, §5 Discussion, §6 Related Work,
   §7 Conclusion. Design goals G3 and G4 now read scalability and
   quality, as in the handbook (#18).
+- Eleven reference files were not named anywhere in their own skill.
+  Eight have shipped since 1.0.0 without a pointer: the four
+  per-principle files (`paradigm-first-principles.md`,
+  `paradigm-elephant.md`, `paradigm-technology-cycle.md`,
+  `paradigm-hamming.md`), `paradigm-examples.md` and
+  `worked-examples.md` in `idea-evaluator`, and `worked-examples.md`
+  in `intro-drafter` and `tech-paper-template`. `SKILL.md` now points
+  at each of them from the section it supports. The other three are
+  the shared-copy files in `paper-writer` (`section-conventions.md`,
+  `academic-phrasebank.md`, `ai-tone-guardrails.md`), which only
+  other skills named; Phase 4 of `paper-writer` now points at them.
+  The `idea-evaluator` and `intro-drafter` examples no longer claim
+  to match the current output format. The three `worked-examples.md`
+  files now say they are illustrative and that the handbook case
+  studies govern facts about the papers (#18).
+- `benchmark-paper-template/SKILL.md` said seven reference files; the
+  References section lists eight. `skills/README.md` and
+  `skills/README.en.md` still called the skill an orchestrator that
+  detects the current stage; they now describe the current skill
+  (#18).
 
 ## [2.1.0] - 2026-07-10
 
