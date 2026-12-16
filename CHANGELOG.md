@@ -25,6 +25,20 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   `vibe-research-workflow`) still said `CC-BY-4.0` from before the
   license change in 2.0.0. They now say `CC-BY-NC-SA-4.0`, the same as
   `LICENSE`. `drawio-reconstruction` keeps its MIT License.
+- `benchmark-paper-template` references named `bench-gap-analysis`,
+  `bench-design` and other `bench-*` names as if they were skills. No
+  such skill exists. They now point at the matching reference file.
+  `orchestrator-notes.md` is marked as historical: its stage table keeps
+  the old names as history, and its table header no longer says to invoke
+  them (#18).
+- The Section skeleton in `benchmark-paper-template/SKILL.md` was off by
+  one against the handbook 3.4 and `references/paper-structure.md`, and
+  had no Conclusion. It now follows the handbook: §2 The Proposed
+  Benchmark (2.1 Design Goals + Task Scope, 2.2 Construction Pipeline,
+  2.3 Benchmark Characteristics), §3 Specialized Model / Companion
+  Method (optional), §4 Experiments, §5 Discussion, §6 Related Work,
+  §7 Conclusion. Design goals G3 and G4 now read scalability and
+  quality, as in the handbook (#18).
 
 ## [2.1.0] - 2026-07-10
 
