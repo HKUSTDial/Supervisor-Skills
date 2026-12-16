@@ -14,7 +14,7 @@ A Benchmark paper does not win by proposing a new algorithm. It wins by defining
 
 1. **Five-pillar completeness audit**: is the Research Gap articulated? Is the Construction Pipeline principled? Is the Evaluation Framework fine-grained? Do the Empirical Findings reveal capability boundaries? Is a Companion Method warranted?
 2. **Introduction six-part logic chain**: Background + Running Example, Existing-Benchmark Limitations (no more than three), Research Questions, Design Considerations, Our Proposal, Contributions.
-3. **Section skeleton for §2 to §7**: Task and Design Goals, Construction Pipeline, Optional Companion Method, Experiments organized by RQ, Discussion and Research Opportunities, Related Work with benchmark comparison table, Conclusion.
+3. **Section skeleton for §2 to §7**: the Proposed Benchmark (design goals and task scope, construction pipeline, benchmark characteristics), Optional Companion Method, Experiments organized by RQ, Discussion and Research Opportunities, Related Work with benchmark comparison table, Conclusion.
 4. **Pre-submission self-check**: four-category reviewer checklist (Introduction, Benchmark section, Experiments, Overall) with Critical, Major, Minor severity.
 
 ## Benchmark paper vs technical paper
@@ -49,12 +49,15 @@ For technical and position papers, use the `tech-paper-template` skill. For the 
 
 ## Section skeleton
 
-- **§2 Task + Design Goals**: problem formulation, goals (G1 coverage, G2 fine-grained diagnostics, G3 reproducibility, G4 contamination resistance). See `references/benchmark-design.md`.
-- **§3 Construction Pipeline**: sources, generation, annotation protocol, QC, statistical profile. Figure 2 is the canonical pipeline diagram. See `references/construction-pipeline.md`.
-- **§4 Companion Method (optional)**: a specialized model whose training set is this benchmark.
-- **§5 Experiments**: organized by RQ. Include the Overall Performance table (typically the largest table in the paper), fine-grained analysis, a human baseline when available, and bolded *Finding X:* summaries. See `references/experiments.md`.
-- **§6 Discussion + Research Opportunities**: what the findings reveal and what comes next.
-- **§7 Related Work**: a benchmark comparison table (often labelled Table 1) is essential, either here or at the end of §1.
+- **§2 The Proposed Benchmark**:
+  - **2.1 Design Goals + Task Scope**: problem formulation, goals (G1 coverage, G2 fine-grained diagnostics, G3 reproducibility, G4 contamination resistance), what is and is not evaluated. See `references/benchmark-design.md`.
+  - **2.2 Construction Pipeline**: sources, generation, annotation protocol, QC. Figure 2 is the canonical pipeline diagram. See `references/construction-pipeline.md`.
+  - **2.3 Benchmark Characteristics**: statistical profile, dataset statistics table (Table 2), distribution charts, data examples.
+- **§3 Companion Method (optional)**: a specialized model whose training set is this benchmark.
+- **§4 Experiments**: organized by RQ. Include the Overall Performance table (typically the largest table in the paper), fine-grained analysis, a human baseline when available, and bolded *Finding X:* summaries. See `references/experiments.md`.
+- **§5 Discussion + Research Opportunities**: what the findings reveal and what comes next.
+- **§6 Related Work**: a benchmark comparison table (often labelled Table 1) is essential, either here or at the end of §1.
+- **§7 Conclusion**: the core contributions and key findings in about half a page.
 
 The full section-by-section writing guide with page budgets and figure placement is in `references/paper-structure.md`.
 
