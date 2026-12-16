@@ -42,7 +42,7 @@ Following the natural order a PhD student takes for their first top-venue paper:
 
 ### Track 2: benchmark / evaluation paper
 
-The benchmark pipeline is more strictly sequential than the technical-paper track: each stage gates the next. **[benchmark-paper-template](benchmark-paper-template/SKILL.md)** is the orchestrator for this track: a single skill bundles the full six-stage workflow (Gap → Design → Construction → Experiments → Paper Structure → Checklist) and produces the five-pillar framework (Research Gap, Construction Pipeline, Evaluation Framework, Empirical Findings, optional Companion Method).
+The benchmark pipeline is more strictly sequential than the technical-paper track: each stage gates the next. **[benchmark-paper-template](benchmark-paper-template/SKILL.md)** is the core skill for this track: a single skill bundles thinking support for six stages (Gap → Design → Construction → Experiments → Paper Structure → Checklist), each covered in its own reference file, and produces the five-pillar framework (Research Gap, Construction Pipeline, Evaluation Framework, Empirical Findings, optional Companion Method).
 
 For a benchmark paper, the starting and ending point are both this one skill; the two core figures additionally need figure-designer, and the pre-submission audit still lands on pre-submission-reviewer.
 
@@ -123,16 +123,16 @@ Each card translates the SKILL.md spec into plain-reader language, adds the matc
 - **Matching handbook chapters**: [3.1 Essentials](../handbook-en/03_Paper_Writing/3.1_the-essentials-of-a-research-paper.md) · [3.3 Technical paper template](../handbook-en/03_Paper_Writing/3.3_technical-paper-template.md) · [3.5 Writing details](../handbook-en/03_Paper_Writing/3.5_writing-details-and-checklist.md)
 - **Up- and downstream**: upstream is **tech-paper-template** (skeleton) and **intro-drafter** (Introduction prose); downstream is **paper-polish** (language) and **pre-submission-reviewer** (final audit).
 
-### benchmark-paper-template — the all-in-one orchestrator for benchmark papers
+### benchmark-paper-template — the all-in-one skill for benchmark papers
 
-- **Positioning**: built specifically for benchmark / evaluation papers; bundles the five-pillar framework (Research Gap, Construction Pipeline, Evaluation Framework, Empirical Findings, optional Companion Method) plus the six-stage workflow into a single skill.
+- **Positioning**: built specifically for benchmark / evaluation papers; bundles the five-pillar framework (Research Gap, Construction Pipeline, Evaluation Framework, Empirical Findings, optional Companion Method) plus one reference file per stage into a single skill.
 - **When to trigger**:
   - Starting a benchmark project, thinking from "why does this benchmark need to exist"
   - Data has been collected, but the evaluation dimensions are fuzzy
   - Experiments are done; unclear whether each Finding-X insight is deep enough
   - Working through the benchmark-paper checklist before submission
-- **Six stages**: Gap Analysis → Design → Construction Pipeline → Experiments → Paper Structure → Checklist. The skill **first detects the current stage**, then routes to the relevant thinking support.
-- **Output**: per-stage deliverables + a six-part Introduction logic chain + a Section 2-7 skeleton + a pre-submission checklist.
+- **Six stages**: Gap Analysis → Design → Construction Pipeline → Experiments → Paper Structure → Checklist. Each stage has its own reference file, read when that stage needs it.
+- **Output**: a five-pillar completeness audit + a six-part Introduction logic chain + a Section 2-7 skeleton + a pre-submission checklist.
 - **Matching handbook chapters**: [3.4 Benchmark and evaluation paper template](../handbook-en/03_Paper_Writing/3.4_benchmark-paper-template.md) · [6.3 LEAD writing analysis](../handbook-en/06_Case_Studies/6.3_vldb2026-lead-analysis.md)
 - **Cross-link**: figure-designer (the two core figures) · pre-submission-reviewer (final audit).
 

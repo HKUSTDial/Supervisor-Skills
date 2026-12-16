@@ -42,7 +42,7 @@ Supervisor-Skills 的内容被分成三层，各有各的读者：
 
 ### 主线二：Benchmark / Evaluation 类论文
 
-Benchmark 管线比技术论文更强调阶段先后，每个环节都要先于下一个完成。**[benchmark-paper-template](benchmark-paper-template/SKILL.md)** 是这条主线上的编排器：一份技能内置了"Gap → Design → Construction → Experiments → Paper Structure → Checklist"六阶段的完整思考支撑，按当前阶段自动定位并输出对应的五大支柱（Research Gap / Construction Pipeline / Evaluation Framework / Empirical Findings / 可选的 Companion Method）。
+Benchmark 管线比技术论文更强调阶段先后，每个环节都要先于下一个完成。**[benchmark-paper-template](benchmark-paper-template/SKILL.md)** 是这条主线上的核心技能：一份技能内置了"Gap → Design → Construction → Experiments → Paper Structure → Checklist"六个阶段的思考支撑，每个阶段的展开放在一份 reference 文件里，并输出五大支柱（Research Gap / Construction Pipeline / Evaluation Framework / Empirical Findings / 可选的 Companion Method）。
 
 写 Benchmark 论文，起点与终点都是这一个技能；两张核心图的设计需要额外调用 figure-designer，投稿前的细节审核仍然落在 pre-submission-reviewer。
 
@@ -123,16 +123,16 @@ Benchmark 管线比技术论文更强调阶段先后，每个环节都要先于�
 - **对应 handbook 章节**：[3.1 全流程](../handbook/03_Paper_Writing/3.1_完成一篇科研论文你需要做几件事情.md) · [3.3 技术类模板](../handbook/03_Paper_Writing/3.3_技术类Full_Paper思考模板.md) · [3.5 写作细节](../handbook/03_Paper_Writing/3.5_写作细节与Checklist.md)
 - **上下游**：上游 **tech-paper-template**（骨架）与 **intro-drafter**（Intro 正文）；下游 **paper-polish**（磨语言）与 **pre-submission-reviewer**（投稿前审核）。
 
-### benchmark-paper-template — Benchmark 论文的一站式编排器
+### benchmark-paper-template — Benchmark 论文的一站式技能
 
-- **定位**：专为 Benchmark / Evaluation 类论文设计，把五大支柱（Research Gap、Construction Pipeline、Evaluation Framework、Empirical Findings、可选的 Companion Method）和六阶段工作流打包为一个技能。
+- **定位**：专为 Benchmark / Evaluation 类论文设计，把五大支柱（Research Gap、Construction Pipeline、Evaluation Framework、Empirical Findings、可选的 Companion Method）和六个阶段的 reference 文件打包为一个技能。
 - **什么时候触发**：
   - 开始一个 Benchmark 项目，从"为什么需要这个 Benchmark"开始思考
   - 已经收了数据，但 evaluation 维度定义模糊
   - 实验做完，不确定 Finding-X 是否"够深"
   - 投稿前对照 Benchmark Paper Checklist 走一遍
-- **六阶段**：Gap Analysis → Design → Construction Pipeline → Experiments → Paper Structure → Checklist。技能会**先识别当前所处阶段**，再路由到对应的思考支撑。
-- **产出**：阶段性交付物 + 六段式 Introduction 逻辑链 + Section 2-7 骨架 + 投稿前检查单。
+- **六阶段**：Gap Analysis → Design → Construction Pipeline → Experiments → Paper Structure → Checklist。每个阶段对应一份 reference 文件，需要时读取对应的那一份。
+- **产出**：五大支柱完整性审核 + 六段式 Introduction 逻辑链 + Section 2-7 骨架 + 投稿前检查单。
 - **对应 handbook 章节**：[3.4 Benchmark 与 Evaluation 类论文思考模板](../handbook/03_Paper_Writing/3.4_Benchmark与Evaluation类论文思考模板.md) · [6.3 LEAD 写作剖析](../handbook/06_Case_Studies/6.3_VLDB_2026_LEAD写作剖析.md)
 - **横向接龙**：figure-designer（两张核心图）· pre-submission-reviewer（细节审核）。
 
