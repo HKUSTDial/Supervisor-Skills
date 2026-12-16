@@ -84,6 +84,9 @@ Fill the seven cells:
 If a cell is incomplete given the user's inputs, mark it as a gap
 with severity.
 
+See: references/worked-examples.md for the template filled in for
+Alpha-SQL, AFlow, and LEAD, each with its consistency checks.
+
 ### Step 3: Run four self-consistency checks
 
 See: references/consistency-checks.md for the detailed checking
