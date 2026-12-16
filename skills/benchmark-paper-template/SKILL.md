@@ -50,10 +50,10 @@ For technical and position papers, use the `tech-paper-template` skill. For the 
 ## Section skeleton
 
 - **§2 The Proposed Benchmark**:
-  - **2.1 Design Goals + Task Scope**: problem formulation, goals (G1 coverage, G2 fine-grained diagnostics, G3 reproducibility, G4 contamination resistance), what is and is not evaluated. See `references/benchmark-design.md`.
+  - **2.1 Design Goals + Task Scope**: problem formulation, goals (G1 coverage, G2 fine-grained diagnostics, G3 scalability, G4 quality), what is and is not evaluated. See `references/benchmark-design.md`.
   - **2.2 Construction Pipeline**: sources, generation, annotation protocol, QC. Figure 2 is the canonical pipeline diagram. See `references/construction-pipeline.md`.
-  - **2.3 Benchmark Characteristics**: statistical profile, dataset statistics table (Table 2), distribution charts, data examples.
-- **§3 Companion Method (optional)**: a specialized model whose training set is this benchmark.
+  - **2.3 Benchmark Characteristics**: statistical profile, dataset statistics table (Table 2), distribution charts, data examples. See `references/construction-pipeline.md`.
+- **§3 Specialized Model / Companion Method (optional)**: a specialized model whose training set is this benchmark.
 - **§4 Experiments**: organized by RQ. Include the Overall Performance table (typically the largest table in the paper), fine-grained analysis, a human baseline when available, and bolded *Finding X:* summaries. See `references/experiments.md`.
 - **§5 Discussion + Research Opportunities**: what the findings reveal and what comes next.
 - **§6 Related Work**: a benchmark comparison table (often labelled Table 1) is essential, either here or at the end of §1.
