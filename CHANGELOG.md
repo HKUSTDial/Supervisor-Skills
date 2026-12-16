@@ -27,7 +27,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   `LICENSE`. `drawio-reconstruction` keeps its MIT License.
 - `benchmark-paper-template` references named `bench-gap-analysis`,
   `bench-design` and other `bench-*` names as if they were skills. No
-  such skill exists. They now point at the matching reference file.
+  such skill exists. They now point at the matching reference file, or
+  the label is removed.
   `orchestrator-notes.md` is marked as historical: its stage table keeps
   the old names as history, and its table header no longer says to invoke
   them (#18).
