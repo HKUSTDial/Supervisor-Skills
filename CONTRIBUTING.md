@@ -26,6 +26,7 @@ Each skill directory at `skills/<name>/` or `others/<name>/` contains:
 - No Chinese characters in SKILL.md (the canonical Chinese curriculum lives at `handbook/`; English mirror at `handbook-en/`).
 - All `See: references/X.md` pointers must resolve to existing files.
 - No nested references (`SKILL.md -> refs/a.md -> refs/b.md` is illegal).
+- Every `references/*.md` file must be named in another file of the same skill, usually by a `See:` pointer in `SKILL.md`. An unreferenced file fails the lint.
 - Reference files shared across skills are duplicated per consuming skill (skills stay self-contained); each copy carries a header naming its canonical, and copies must stay byte-identical to the canonical below the header (`python scripts/check_shared_sync.py`).
 - Commits must not contain "Claude", "Co-Authored-By: Claude", or Anthropic attribution.
 

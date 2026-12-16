@@ -9,6 +9,7 @@ Enforces the hard rules for SKILL.md structure:
  - every "See: references/X.md" pointer resolves
  - no nested references (references/X.md may not link to references/Y.md)
  - references/*.md longer than 100 lines must have a table of contents in the first 20 lines
+ - every references/*.md is named in another file of the same skill (no orphans)
  - no Claude or Anthropic attribution strings
 
 Exit 0 on clean, 1 on any violation. Prints one line per violation.
@@ -151,6 +152,31 @@ def check_reference_file(path: Path) -> list[str]:
     return errors
 
 
+def check_orphans(skill_dir: Path) -> list[str]:
+    """Flag references/*.md files that no other file in the skill names."""
+    errors: list[str] = []
+    ref_dir = skill_dir / "references"
+    if not ref_dir.is_dir():
+        return errors
+    texts: dict[Path, str] = {}
+    for path in sorted(skill_dir.rglob("*")):
+        if not path.is_file():
+            continue
+        try:
+            texts[path] = path.read_text()
+        except UnicodeDecodeError:
+            continue
+    for ref_md in sorted(ref_dir.rglob("*.md")):
+        name = re.compile(r"(?<![A-Za-z0-9_\-])" + re.escape(ref_md.name))
+        if not any(
+            name.search(text) for path, text in texts.items() if path != ref_md
+        ):
+            errors.append(
+                f"{ref_md}: orphan reference; no other file in {skill_dir} names {ref_md.name!r}"
+            )
+    return errors
+
+
 def lint_skill(skill_dir: Path) -> list[str]:
     errors: list[str] = []
     skill_md = skill_dir / "SKILL.md"
@@ -198,6 +224,7 @@ def lint_skill(skill_dir: Path) -> list[str]:
     if ref_dir.is_dir():
         for ref_md in sorted(ref_dir.rglob("*.md")):
             errors.extend(check_reference_file(ref_md))
+        errors.extend(check_orphans(skill_dir))
 
     return errors
 
