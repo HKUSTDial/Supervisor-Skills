@@ -174,6 +174,11 @@ Hard writing rules:
 7. **No internal scaffolding in the output.** CER skeletons, paradigm calls,
    chain checks all stay silent.
 
+See: references/section-conventions.md for per-section conventions,
+references/academic-phrasebank.md for the verb ladder and phrase
+alternatives, and references/ai-tone-guardrails.md for the
+inflated-claim wordlist used in the AI-trace scan.
+
 ### Phase 4.5: Red flags (stop signals while writing)
 
 | The thought | The correct move |
