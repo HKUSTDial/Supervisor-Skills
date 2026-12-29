@@ -79,6 +79,11 @@ or comparisons).
 - [ ] Discussion explains why, without re-narrating the Results' what?
 - [ ] Conclusion answers the Introduction's question, without a
       section-by-section recap?
+- [ ] Conclusion sticks to our own key work: no related-work survey and no
+      comparison against a named paper (generic language if a comparison is
+      needed)?
+- [ ] Conclusion adds no new contribution, content, self-disclaimer, or
+      expanded limitation?
 - [ ] Abstract and Conclusion are not word-swapped duplicates?
 - [ ] No finding appears in more than three sections?
 
@@ -92,6 +97,19 @@ or comparisons).
 - [ ] Zero bracketed placeholder tags of any kind, any variant?
 - [ ] No process preambles ("Let me first analyze...", "Based on the
       evidence collected...", or any-language equivalents)?
+- [ ] No local or private workspace paths, filenames, script names, notebook
+      cells, run or config IDs, or internal tool names?
+- [ ] No internal labels, codenames, version/draft/reviewer labels, or
+      undefined abbreviations?
+- [ ] No code variable/function/class names unless the paper studies code;
+      code literals that are mathematical quantities are typeset as math?
+- [ ] No work-record or exploration leakage (time windows, screening counts,
+      internal decisions, resource logs, prompts, test counts)?
+- [ ] No trial-and-error history (failed attempts, tuning logs, workarounds)?
+- [ ] Required experimental conditions (hardware, framework, precision, budget,
+      hyperparameters, seeds, splits) stated as facts, not runtime files?
+- [ ] No defensive disclaimers or stacked negation outside Limitations;
+      boundary conditions stated directly?
 
 ### 2.6 Formulas and tables
 

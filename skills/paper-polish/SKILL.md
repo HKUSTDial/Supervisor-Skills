@@ -112,7 +112,10 @@ A workable sequence; it is a method, not a ritual:
    logic itself broken (several points crammed into one paragraph, claims
    without evidence, correlation stated as causation)? If the problem is
    structural, sentence-polishing will not save it; tell the author it needs
-   redrafting rather than polishing (route to `paper-writer`).
+   redrafting rather than polishing (route to `paper-writer`). Check content
+   hygiene too: engineering residue, internal information, work-record
+   leakage, code identifiers, trial-and-error history, and defensive
+   disclaimers are content-level problems, not style preferences.
 3. **Edit.** Within the faithfulness rule, make the language clearer and more
    idiomatic. Section conventions, calibration, and AI-tone guidance follow
    below.
@@ -131,6 +134,20 @@ searchable and restrained.
 See: references/section-conventions.md for per-section conventions and common
 faults.
 
+## Content hygiene
+
+Some passages are true in the workspace but do not belong in the paper. Use the
+shared reference for the full screen. See: references/content-hygiene.md.
+
+- Residue such as workspace paths, run or config IDs, private code identifiers,
+  version or review labels, and test counts is not wording to polish. Flag it as
+  a candidate for deletion; if you remove it, list each deletion in the change
+  notes.
+- Defensive disclaimers and stacked negation are rewritten toward boundary
+  conditions, or flagged as meaning-risk edits for the author to confirm. Keep
+  genuine, specific limitations.
+- The faithfulness rule protects scientific meaning, not workspace residue.
+
 ## Calibration: do not let the author overclaim
 
 Credibility comes from proportion. Help the author hold the line, and equally:
@@ -146,6 +163,10 @@ Match verbs to evidence strength: strong verbs (show, demonstrate, establish)
 only on solid evidence; medium (suggest, indicate, be consistent with) for
 reasonable-but-open findings; weak (may reflect, appears to) for speculation.
 
+The opposite failure is defensive hedging: stacked negation, pre-empting
+objections nobody raised, or disclaimers outside Limitations. State boundary
+conditions instead; see references/ai-tone-guardrails.md.
+
 See: references/academic-phrasebank.md for the full verb ladder and phrase
 alternatives.
 
@@ -157,6 +178,9 @@ better. Reviewers see through it, and it is dishonest.
 Instead of "previous methods all fail", state the difference precisely:
 "Although previous studies showed X, their performance under Y remains
 unclear." This keeps integrity and still makes the gap plain.
+
+Describe each work by its object and assumptions, not by who covered the
+topic more completely, and never belittle a line of work.
 
 ## Removing AI tone
 

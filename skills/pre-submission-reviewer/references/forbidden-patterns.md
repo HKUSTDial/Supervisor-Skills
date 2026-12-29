@@ -6,8 +6,9 @@
 2. Banned AI-tone vocabulary
 3. Chartjunk patterns
 4. Overclaim patterns
-5. Plagiarism red lines
-6. Detection heuristics
+5. Defensive hedging and disclaimers
+6. Plagiarism red lines
+7. Detection heuristics
 
 ## 1. Em-dash misuse
 
@@ -114,7 +115,43 @@ Each overclaim is a MAJOR finding. Reviewers keep a running
 grudge against papers that overclaim in the Introduction; the
 cost compounds over the review cycle.
 
-## 5. Plagiarism red lines
+## 5. Defensive hedging and disclaimers
+
+Defensive writing pre-emptively negates the paper to look safe. It is hard
+to catch in review because it looks like academic caution.
+
+Common forms:
+
+- stacked negation: "cannot show", "does not imply", "cannot prove",
+  "cannot guarantee" repeated in one passage;
+- empty qualifiers repeated: in some sense, to some extent, arguably,
+  it could be argued that, we cautiously note;
+- pre-empting a virtual opponent: "a critic might say ...", "even if
+  someone questions ...", "to answer this concern, we ...";
+- pre-justifying untested experiments: "we did not test X because ...";
+- stacked hedges ("could potentially possibly") and double negatives;
+- "we do not claim ..." outside Limitations, over-apology
+  (unfortunately, sadly, we regret that), and announcing method flaws
+  as failure in advance;
+- arguing with an imagined reader: "we say so", "an honest account",
+  "category error", "the problem is not new".
+
+Test: is the sentence stating a fact or boundary, or fighting a reader
+who has not objected? A confident one-sentence limitation is normal and
+stays.
+
+- Bad: "Our results show X, but this does not prove Y or that we solved Z."
+- Good: "Under condition C, results show X; beyond C the guarantee does not apply."
+- Bad: "Unfortunately, we did not implement X because ..."
+- Good: "X is outside the scope of the present guarantee."
+
+Keep genuine, specific, verifiable limitations in Limitations. Only
+self-defence against an unasked objection is removed. A single occurrence
+is MINOR; repeated defensive disclaimers or a passage that argues with an
+imagined reader is MAJOR. content-hygiene.md carries the full list and
+the boundary-condition rewrite.
+
+## 6. Plagiarism red lines
 
 Never copy sentences from other papers, including the author's
 own prior papers without explicit reuse acknowledgement. This
@@ -129,7 +166,7 @@ Plagiarism detection is a CRITICAL finding that blocks submission.
 When the paper's Related Work or Introduction paraphrases prior
 work too closely, rewrite in the author's own words.
 
-## 6. Detection heuristics
+## 7. Detection heuristics
 
 For the banned-vocabulary scan:
 

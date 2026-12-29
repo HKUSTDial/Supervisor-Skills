@@ -6,12 +6,13 @@
 ## Table of contents
 
 1. Introduction
-2. Methods
-3. Results
-4. Discussion
-5. Conclusion
-6. Abstract
-7. Title
+2. Related Work
+3. Methods
+4. Results
+5. Discussion
+6. Conclusion
+7. Abstract
+8. Title
 
 Each section has its own job and conventions. Consult this when polishing or
 drafting needs finer per-section guidance. Each entry lists the questions the
@@ -34,6 +35,25 @@ Common faults:
 
 Avoid: long historical build-up, detailed results, and inflated novelty claims
 before the gap is defined.
+
+## Related Work
+
+Must answer: which lines of work does this paper build on or depart from, what
+are their objects and assumptions, and where is the precise difference?
+
+Recommended order: group by theme; name the line and representative works;
+state the setting or assumption each makes; state what this paper changes.
+
+Common faults:
+- Straw-man summaries ("previous methods all fail").
+- Ranking who covered the topic more completely instead of comparing objects
+  and assumptions.
+- Belittling words (weak, flawed, limited, only, fails to, cannot handle) used
+  as a blanket summary of other work.
+- Private labels or codenames for other people's work.
+
+Avoid: ranking researchers or lines of work; state what each work assumes,
+what it guarantees, and its boundary.
 
 ## Methods
 
@@ -95,6 +115,13 @@ contribution or significance, give the boundary or outlook.
 
 The conclusion is not an abbreviated Discussion. Do not introduce new experiments
 here, and do not close with generic praise of the work.
+
+Summarize only the paper's own key work. Do not turn the Conclusion into a
+related-work survey or compare against a named paper; if a comparison is needed,
+use generic language. Do not add a new contribution or content absent from the
+Abstract or Introduction, and do not add a new self-disclaimer or an expanded
+limitation at the end. Keep it to one or two paragraphs (about half a page at
+most) and avoid empty impact talk.
 
 ## Abstract
 

@@ -37,10 +37,37 @@ receives and what must never appear in it.
   verified", "to be specified by authors", "to be confirmed", "user
   provided", "model inference", and all variants.
 - Emoji, decorative bolding, and alert boxes.
+- Local workspace paths and file references: `C:\...`, `~/...`, `/tmp/...`,
+  `results/foo.json`, `exp_logs/`, CSV row or notebook cell numbers, and
+  pointers such as "see xxx.csv".
+- Internal labels and codenames: run or config IDs (`run_...`, `config_v3.yaml`,
+  `exp7b`), `P1`/`Method A`/`Paper X`, dataset codenames, version and
+  review-cycle labels (`v2`, `round 2`, `draft 3`, `R1`, `Reviewer 2`,
+  `rebuttal`, `response letter`), private abbreviations, and undefined
+  author-coined abbreviations.
+- Code variable, function, or class names in the body unless the paper studies
+  code (then define them and list them in a code listing or appendix). Code
+  literals used as mathematical quantities are typeset as mathematics.
+- Trial-and-error history: failed attempts, tuning logs, debugging clues, or
+  abandoned experiments, unless an error is a contrastive line of thought.
+  Test counts and implementation diaries ("N unit tests", "N files") also stay
+  out.
+- Defensive disclaimers or stacked negation outside Limitations; state boundary
+  conditions instead.
 
 These are scaffolding: they are how the work gets thought, not what the
 author should read. On catching yourself writing one, delete it and continue
 with the prose.
+
+## Public artifacts and experimental conditions
+
+Public, reproducible artifacts (DOI, arXiv, public repository or dataset URL,
+license, supplementary material) are legitimate content. Workspace paths and
+private files are not. The experimental environment that produced the results
+(GPU model and count, memory, framework and version, precision, budget,
+hyperparameters, seeds, dataset splits, latency-measurement hardware) belongs
+in the paper as facts, not as a log of which machine or directory ran it.
+The content-hygiene.md reference carries the full rules.
 
 ## Formulas, tables, and emphasis in paper prose
 

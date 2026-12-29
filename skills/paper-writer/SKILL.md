@@ -40,6 +40,10 @@ These hold for every task this skill performs:
 5. Real results and planned or expected results are phrased differently and
    never mixed.
 6. Internal planning never leaks into the output.
+7. Only paper-facing content enters the manuscript. Working notes, workspace
+   paths, internal labels, code identifiers, and engineering history stay in
+   working files; experimental conditions that shape the results belong in
+   the paper, stated as facts. See: references/content-hygiene.md.
 
 The full discipline, including the evidence hierarchy and the Evidence Map:
 see references/evidence-discipline.md.
@@ -173,11 +177,18 @@ Hard writing rules:
    same finding appears in at most three sections.
 7. **No internal scaffolding in the output.** CER skeletons, paradigm calls,
    chain checks all stay silent.
+8. **No engineering residue.** Do not cite local results files, workspace
+   paths, run or config IDs, private code identifiers, or trial-and-error
+   history; cite paper-internal Table, Figure, or Equation numbers or public
+   artifacts. Keep required experimental conditions (hardware, framework and
+   version, precision, budget, hyperparameters, seeds, splits) stated as facts
+   in the paper.
 
 See: references/section-conventions.md for per-section conventions,
 references/academic-phrasebank.md for the verb ladder and phrase
-alternatives, and references/ai-tone-guardrails.md for the
-inflated-claim wordlist used in the AI-trace scan.
+alternatives, references/ai-tone-guardrails.md for the
+inflated-claim wordlist used in the AI-trace scan, and
+references/content-hygiene.md for what stays out of the manuscript.
 
 ### Phase 4.5: Red flags (stop signals while writing)
 
@@ -196,6 +207,10 @@ inflated-claim wordlist used in the AI-trace scan.
 | "It works because of spectral decomposition / gradient coupling..." | Stop. The user described no such mechanism |
 | "Targets differ tenfold / fewer than ten pixels / hundreds of classes" | Stop. The user gave no such magnitudes |
 | "A concrete failure case would illustrate this" | Stop. No invented domain vignettes. Use the user's own description |
+| "I'll cite the local results file to back this number" | Stop. Cite the paper's Table, Figure, or Equation or a public artifact; abstract local details |
+| "Readers can reproduce it if I give run_07 / config_v3 / the cluster name" | Stop. Internal run, config, and machine IDs stay out; report required experimental conditions as facts |
+| "I'll mention my function or variable name to make the method precise" | Stop unless the paper studies code. Use a defined term or mathematical notation |
+| "We tried X first, it failed, then we built Y" | Stop unless X is a contrastive approach. Trial and error is not a finding |
 
 ### Phase 5: Review
 
@@ -203,8 +218,8 @@ Three parts, in order:
 
 1. **Source recall check plus inline checklist.** Walk
    references/verification-checklist.md: facts, evidence matching,
-   cross-section discipline, AI-trace scan, formulas and tables, delivery
-   format.
+   cross-section discipline, content hygiene, AI-trace scan, formulas and
+   tables, delivery format.
 2. **Independent citation verification.** Mandatory for full papers, Final
    mode, or three or more citations; a fresh-context sub-agent receives only
    the prose and the reference list and verifies every entry through

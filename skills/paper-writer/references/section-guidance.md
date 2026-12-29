@@ -37,6 +37,10 @@ Do not write "for a survey, see ...". Do not write "while many works have
 explored ...". Each paragraph should leave the reader knowing exactly where
 this paper sits.
 
+Describe other work by its object and assumptions, not by ranking who covered
+it more completely. Never belittle a line of work; state its setting, what it
+guarantees, and the precise difference from this paper.
+
 ## 3. Methods
 
 Open with a one-paragraph overview: name the framework (one sentence), state
@@ -92,6 +96,10 @@ The Discussion is where the paper earns its venue tier. Three layers:
    validated X under condition Y" or "the proposed mechanism for Z needs
    experiment W".
 
+   Write limits as boundary conditions: under what conditions the claims hold
+   and what changes beyond them. Keep genuine, specific, verifiable
+   limitations; avoid defensive disclaimers and stacked negation.
+
 Voice discipline is critical here: "is consistent with" for agreement with
 prior reports; "suggests that" for supported hypotheses; "we hypothesise
 that" for proposed but untested mechanisms; "would require further
@@ -107,6 +115,12 @@ Second: two or three concrete next steps or open questions.
 
 Do not summarise section by section. Do not introduce new material. Do not
 repeat the Abstract.
+
+Summarise only the paper's own key work. Do not survey related work here or
+compare against a named paper; if a comparison is needed, use generic
+language. Do not add a new contribution, a new self-disclaimer, or an expanded
+limitation at the end. Keep it to one or two paragraphs (about half a page at
+most) and avoid empty impact talk.
 
 ## 7. Future Work (when separate from the Conclusion)
 

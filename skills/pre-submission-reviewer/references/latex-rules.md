@@ -10,6 +10,7 @@
 6. Equations
 7. Quotation marks and dashes
 8. Revision conventions
+9. Emphasis and restrained markup
 
 ## 1. File organisation
 
@@ -116,15 +117,21 @@ Rule L11: equation numbering should be contiguous within a
 section. Use `\label` on each numbered equation to allow
 rearranging without renumbering manually.
 
+Rule L12: keep an equation on one line when it fits. Split it with
+`aligned`, `split`, or `multline` only when it genuinely exceeds the
+line or has distinct logical steps; do not wrap an otherwise
+single-line equation just to match the visual layout of other
+equations. Use one equation environment convention consistently.
+
 ## 7. Quotation marks and dashes
 
-Rule L12: use the LaTeX convention for quotation marks.
+Rule L13: use the LaTeX convention for quotation marks.
 
 - Double quotes: use `` `` `` for open, `` '' `` for close.
 - Single quotes: use `` ` `` for open, `` ' `` for close.
 - Never use the straight ASCII typewriter `"` character.
 
-Rule L13: dashes have three types in LaTeX; use each correctly.
+Rule L14: dashes have three types in LaTeX; use each correctly.
 
 - Hyphen `-`: compound adjectives (high-efficiency, zero-shot).
 - En-dash `--`: number ranges (pages 10--15, 2024--2026).
@@ -156,3 +163,16 @@ Each `r<n>.tex` file opens with a summary table of the reviewer's
 comments and the sections that respond to them. Make the summary
 table the first content in the response file so reviewers can see
 at a glance what was done.
+
+## 9. Emphasis and restrained markup
+
+Rule L15: keep emphasis restrained. `\textbf`, `\emph`, `\underline`,
+`\textsc`, and `\texttt` quickly look cluttered when mixed or repeated
+in a paragraph. Reserve emphasis for defined terms at first use, key
+theorem statements, or one documented convention; do not bold the same
+word class in every caption or table cell unless a defined best-result
+convention explains it.
+
+Also flag all-caps words for emphasis, excess exclamation marks, repeated
+`\noindent`, and stray Markdown or HTML markup (`**bold**`, `<br>`) or
+emoji left in LaTeX prose.

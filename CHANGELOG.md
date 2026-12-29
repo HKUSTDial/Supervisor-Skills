@@ -18,6 +18,13 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   `others/`, which holds skills contributed and maintained by outside
   authors. `skills/` keeps the ten anchor skills. `scripts/lint_skills.py`
   now checks both directories.
+- `paper-writer`, `paper-polish`, and `pre-submission-reviewer` now share a
+  `content-hygiene` reference and check for engineering residue, internal
+  information, code identifiers, trial-and-error history, and defensive
+  disclaimers that do not belong in a manuscript, while keeping the
+  experimental environment that shapes the results. Related guidance also
+  covers conclusion scope, calm related-work tone, restrained LaTeX emphasis
+  and single-line equations, and engineering-log register.
 
 ### Fixed
 

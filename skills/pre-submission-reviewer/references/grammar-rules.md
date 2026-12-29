@@ -10,6 +10,7 @@
 6. Passive voice
 7. Chinglish patterns
 8. Punctuation in quotations
+9. Register: engineering log versus academic prose
 
 ## 1. Article usage
 
@@ -133,3 +134,24 @@ material). LLM-generated text often defaults to American typography
 Also: use backticks and single or double quotation marks per
 LaTeX convention: `` `` `` for open and `'' '` for close, not the
 straight typewriter character.
+
+## 9. Register: engineering log versus academic prose
+
+Rule G9: write at the object and evidence level, not as an engineering
+log. First-person academic usage ("we propose", "we show", "we prove")
+is normal and stays. Flag process-log subjects and verbs ("we
+implemented", "we ran", "we built", "we tried", "we got") and
+first-person process timelines.
+
+| Bad | Good |
+|---|---|
+| We implemented X and ran experiments on Y. | This paper develops X and evaluates it on Y. |
+| We built a tool to do Z. | This paper proposes a method for Z. |
+| We ran the baseline and got 82%. | The proposed method achieves 82% on ... |
+| First we tried A, then B; finally we got C. | We evaluate the final design under settings ... |
+
+The sentence carries problem, object, guarantee, and evidence: "This
+paper constructs a conservative sequential test ..." or "This paper
+presents sampling inspection tables ...". Do not strip field-specific
+terms that are standard in the field; flag only engineering-context
+phrasing that adds no information.

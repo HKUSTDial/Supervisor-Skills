@@ -143,6 +143,8 @@ capability, skip these two checks and say so in the summary.
 ### Step 2: Dimension 2 Writing details review
 
 See: references/logic-and-structure.md for paragraph-level rules.
+See: references/content-hygiene.md for the full content-hygiene screen and
+examples.
 
 Check:
 
@@ -151,6 +153,13 @@ Check:
 - Paragraphs are not over 10 lines; split if so.
 - No repeated or redundant passages.
 - Abstract covers problem, method, result.
+- Content hygiene screen, run over the full paper: no engineering residue or
+  internal information (local paths, run or config IDs, internal labels,
+  codenames, version or reviewer tags, undefined abbreviations); no code
+  identifiers or trial-and-error history; no defensive disclaimers or stacked
+  negation outside Limitations, with boundary conditions stated directly.
+- Related Work describes other work by its object and assumptions, without
+  belittling or ranking who covered the topic more completely.
 
 ### Step 3: Dimension 3 English grammar review
 
@@ -167,6 +176,7 @@ Check the usual suspects:
 - Which versus that.
 - Sentence length; split long sentences at "Specifically,".
 - Chinglish patterns.
+- Engineering-log register (Rule G9).
 
 ### Step 4: Dimension 4 LaTeX format review
 
@@ -183,6 +193,10 @@ Check:
 - Labels use underscores, not spaces or hyphens.
 - Vector figure format; no raster.
 - Page-limit compliance.
+- Emphasis is restrained (`\textbf`, `\emph`, and similar markers are not
+  stacked; defined conventions only).
+- Equations stay on one line when they fit; no forced wrapping for visual
+  consistency.
 
 ### Step 5: Dimension 5 Figure quality review
 
@@ -241,13 +255,16 @@ Emit the review in the Output format below.
 - **CRITICAL**: blocks submission. Example: contributions do not
   map to sections; introduction flowchart broken; no real-world
   running example; raster figure in final draft; missing key
-  baseline; page-limit violation.
+  baseline; page-limit violation; identity or confidential information
+  that breaks double-blind anonymity.
 - **MAJOR**: reviewers will flag in first round. Example:
   topic-sentence absent from 3+ paragraphs; em-dash in 5+ places;
   banned AI-tone word in 3+ places; Table 1 comparison missing;
-  chart type mismatched with data.
+  chart type mismatched with data; local private path, internal run ID,
+  or private code identifier leaked into the body.
 - **MINOR**: polish. Example: two long sentences that could be
-  split; default Matplotlib styling; single article error.
+  split; default Matplotlib styling; single article error; isolated
+  defensive disclaimer or stacked hedge.
 
 Severity honesty cuts both ways. A review that lists a dozen MINOR
 items while missing the one rejection-level flaw sends the author to
@@ -282,6 +299,9 @@ Before emitting the review:
 7. **[inspection]** Final score matches the CRITICAL + MAJOR
    count; a score of 9 or 10 requires zero CRITICAL and at most
    two MAJOR items.
+8. **[attestation]** The content-hygiene screen is run in full on the
+   entire paper, not sampled. If the paper is long, the skill states how
+   it chunked the input.
 
 If any [inspection] check fails, mark the output as "needs user
 attention". For [attestation] bullets, the skill states the scope
@@ -315,6 +335,11 @@ and the delivered review stays free of internal checking rituals.
 
 ### Dimension 5: Figure quality
 <same table shape>
+
+### Content hygiene scan
+| # | Quoted text | Category | Severity |
+|---|---|---|---|
+| 1 | <quote> | <local path, internal label, work-record leak, code identifier, trial-and-error, defensive disclaimer, identity> | MAJOR or MINOR |
 
 ### Banned-vocabulary and em-dash scan
 <list with line references>

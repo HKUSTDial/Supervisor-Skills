@@ -41,6 +41,14 @@ Scan item by item; rewrite on hit:
   You are absolutely right. Delete.
 - **Filler and over-hedging**: in order to (use to), due to the fact that (use
   because), could potentially possibly (use may), empty upbeat closers.
+- **Defensive disclaimers and stacked negation**: "cannot show / does not imply /
+  cannot prove" repeated in one passage; pre-empting a virtual opponent ("a
+  critic might say ..."); pre-justifying untested experiments ("we did not test
+  X because ..."); "we do not claim ..." outside Limitations; over-apology
+  (unfortunately, sadly, we regret that); announcing method flaws as failure in
+  advance. A confident one-sentence boundary is normal and stays. Rewrite to
+  boundary conditions; keep genuine, specific limitations in Limitations. Full
+  list and tests: content-hygiene.md.
 
 Closing self-check: ask "where does this passage still read machine-written?", list
 the remaining signals, then rewrite so it does not.
