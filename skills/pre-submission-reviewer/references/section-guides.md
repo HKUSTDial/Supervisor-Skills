@@ -146,6 +146,9 @@ Do:
 - Group by method category, then state differences. Criticise
   closest-related work directly; less-related work gets less
   critique and more acknowledgement.
+- Describe each work by its object and assumptions; state the
+  setting and what it guarantees, not a ranking of who covered the
+  topic more completely. Never belittle a line of work.
 - Citations use conference abbreviations (SIGMOD, VLDB, ICDE,
   TKDE). Pull bibtex from DBLP.
 
@@ -167,3 +170,11 @@ the Introduction.
 
 Close with implications or future directions in one to two
 sentences. Avoid vague claims about "impact".
+
+- Summarise only the paper's own key work; do not survey related work
+  or compare against a named paper (if a comparison is needed, use
+  generic language).
+- Do not add a contribution or content absent from the Abstract or
+  Introduction; do not add a new self-disclaimer or expand limitations
+  at the end.
+- Keep it to one or two paragraphs (about half a page at most).
