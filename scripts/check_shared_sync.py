@@ -33,6 +33,10 @@ SHARED = {
     "paper-polish/references/section-conventions.md": [
         "paper-writer/references/section-conventions.md",
     ],
+    "paper-writer/references/content-hygiene.md": [
+        "paper-polish/references/content-hygiene.md",
+        "pre-submission-reviewer/references/content-hygiene.md",
+    ],
     "paper-writer/references/evidence-discipline.md": [
         "intro-drafter/references/evidence-discipline.md",
     ],
